@@ -12,9 +12,14 @@
 ```
 
 - STEP 4 の apply の最後の行：
-- STEP 4 の `cloudfront_distribution_id`：
+Apply complete! Resources: 36 added, 0 changed, 0 destroyed.
+- STEP 4 の `cloudfront_distribution_id`：E2Y7LWI5HP57XJ
 - STEP 5 のログイン前の API の結果（`curl` の 1 行目）：
+HTTP/2 401
 - STEP 5 の Lambda のログ（STEP 5 の手順 7 のコマンドで表示された行）：
+2026-12-07T05:14:14.776000+00:00 2026/12/07/[$LATEST]844646fbce2c438fb282d27d178c414a Using model: us.amazon.nova-lite-v1:0
+2026-12-07T05:14:15.640000+00:00 2026/12/07/[$LATEST]844646fbce2c438fb282d27d178c414a Bedrock response: {"output": {"message": {"content": [{"text": "こんばんは！今日はどんなことを話したいですか？映画、本、音楽、何でも構わないので、ぜひ教えてください！"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 6, "outputTokens": 32, "totalTokens": 38, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+2026-12-07T05:14:15.657000+00:00 2026/12/07/[$LATEST]844646fbce2c438fb282d27d178c414a REPORT RequestId: 4d900b00-6a02-4029-aa0d-6e4e8f1e3899     Duration: 2674.45 ms    Billed Duration: 3010 ms        Memory Size: 128 MB      Max Memory Used: 90 MB  Init Duration: 335.14 ms
 
 ```text
 
